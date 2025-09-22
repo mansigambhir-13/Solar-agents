@@ -1,0 +1,52 @@
+﻿.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+.controls button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background-color: #21a1c4;
+}
+
+.controls button:disabled {
+  background-color: #666;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 20px;
+  text-align: left;
+  background-color: #333;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 800px;
+}
+
+.status pre {
+  white-space: pre-wrap;
+  font-size: 12px;
+}
